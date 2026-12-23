@@ -1,0 +1,6 @@
+{
+  "name": "PosterBrief",
+  "description": "Movie and event poster design brief generator with Pinterest-inspired color palettes, live theme research search, and free downloadable font pairings for beginners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
